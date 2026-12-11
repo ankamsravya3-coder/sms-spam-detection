@@ -1,5 +1,7 @@
 # SMS Spam Detection System
 
+**Live demo:** https://sms-spam-detection-ewtnsgqsd9mwu8baeb7kx9.streamlit.app
+
 Classifies an SMS as Spam or Not Spam using Machine Learning.
 
 ## Results
@@ -15,9 +17,11 @@ Classifies an SMS as Spam or Not Spam using Machine Learning.
 - Preprocessing: lowercase, remove symbols, stopwords, Porter stemming
 - Features: TF-IDF (3000 features)
 - Best model: SVM (97.78% accuracy, 0.906 F1)
+- Confidence shown in the app is approximate (derived from the SVM decision score)
 
 ## Tech
-Python, Pandas, NLTK, Scikit-learn, Google Colab
+Python, Pandas, NLTK, Scikit-learn, Streamlit, Google Colab
 
 ## Future work
-Telugu support, LSTM/BERT, web app deployment
+Telugu support, LSTM/BERT
+
